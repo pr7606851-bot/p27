@@ -1,0 +1,679 @@
+#control flow statement-loops
+
+#two types of loops
+#  
+#1 For loops 
+#2 while loops
+
+#For loop
+
+
+# for i in range (1,1001):
+#     print(Var) 
+
+# # 20 -> 70 
+# # -20 ->20
+# # 80 -> 50
+
+
+# for i in range(20,71,1):
+#     print(i)
+
+# for i in range(-20,21):
+#     print(i)
+
+# for i in range(80,-51,-1): 
+
+#     print(i)
+# for i  in range(-20,1,1):
+#     print(i)
+
+# # print the table of 5 
+
+# for i in range(5,51,5):
+#     print(i)   
+
+
+# for i in range(9,91,9):
+#     print(i)
+
+# a = int(input("tell your number:-"))
+# for i  in range(a,a*10+1,a):
+#     print(i)
+
+#question 1 **. Print Numbers from 1 to N**
+
+# **. Print Numbers from 1 to N**
+
+#Take an integer N as input and print all numbers from 1 to N.
+
+# Input: 5
+
+# Output: 1 2 3 4 5
+
+# for i in range(1,6,1):
+#     print(i) 
+#question 2  **Q2. Print Numbers from N to 1**
+
+#Take an integer N as input and print numbers from N to 1.
+
+# Input: 5
+# for i in range(5,0,-1):
+#     print(i)
+# or i in range(1,11,2):
+#     print(i)
+#question 3 Print Even Numbers**
+
+#Take an integer N as input and print all even numbers from 1 to N.
+
+# Input: 10
+
+
+
+ #question 4 Take an integer N as input and print all odd numbers from 1 to N.
+
+# Input: 10
+
+# for i in range(10,1,2):
+#     print(i)
+
+#question 5 Take an integer N as input and print its multiplication table from 1 to 10.
+ 
+# Input: 3
+
+
+# for i in range(3,3*10+1,3):
+#     print(i) 
+
+# N = int(input("n: "))
+
+# for i in range (N,0,-1):
+#     print(i) 
+
+#8/12/26
+
+#question 1)
+# n = int(input("Entre the number:-"))
+
+# for i in range(n):
+#     print("hello world")
+
+
+#question 2)
+# n = int(input("Enter the number:-"))
+
+# for i in  range(1,1+n):
+#     print(i)
+
+
+#QUESTION 3) reverse for loop n to 1 
+
+# n = int(input("Enter the number":-))
+
+# for i  in range(n,0,-1):
+#     print(i)
+
+# n = int(input("Tell your number:-"))
+
+# for i in range (1,11):
+#     print(f"{n} x {i} = {n*i}")
+
+ #question 4)
+
+# n = int(input("tell your number:- "))
+# sum = 1 
+
+# for i in range(1,n+1):
+
+#     sum = sum + 1
+
+#     print(f"your sum till {n} is {sum}")
+
+#question 5)
+
+# n = int(input("Enter number" ))
+# fact = 1
+# for i  in range(1,n+1):
+#     fact = fact*i
+ 
+
+# print(f"your sum till {n} is {fact}")
+
+#9/12/26
+
+#print the sum of all even and odd numbers in a range seperatly
+
+# n =  int(input("Enter number"))
+# even_sum = 0
+# odd_sum = 0 
+
+# for i in range(1,n+1):
+#     if i % 2 == 0:
+#         even_sum = even_sum + i 
+#     else:
+#         odd_sum = odd_sum + i 
+
+# print(f"""your even sum is {even_sum } and your odd sum  is {odd_sum} """) 
+
+
+#print the number which is deviseble by 3 and 5 
+
+# n = int(input("tell your number"))
+
+# for i  in range(1,n+1):
+#     if i % 3 == 0 or i % 5 == 0:
+#         print(i)
+
+#print all the factors of a  number
+
+# n = int(input("Enter number:- "))
+
+# for i in range (1,n+1):
+#     if n %i == 0:
+#        print(i)
+
+
+# n = int(input("Enter number:- "))
+
+# for i in range (1,n+1):
+#     if n%i == 0:
+#         print(i)
+
+# n=int(input("Enter number:-"))
+
+# for i in range(1,n+1):
+#     if n % i == 0:
+#         print(i)
+
+# n =  int(input("enter number:-"))
+# for i in range  (1,n+1):
+#     if n % i  ==  0:
+#         print(i)
+
+
+# n = int(input("Enter number:- "))
+
+# for i in range (1,n+1):
+#     if n % i  == 0 :
+#         print(i)
+    
+# n =  int(input("Enter number:- "))
+
+# for i  in range (1,n+1):
+#     if n % i == 0 :
+#      print(i)
+
+
+# n = int(input("Enter number:- "))
+    
+# for i  in range(1,n+1):
+#     if n % i == 0:
+#      print(i)
+
+# n = int(input("Enter number:- "))
+
+# for i in range(1,n+1):
+#     if n % i  == 0 :
+#        print(i)
+   
+# n =  int(input("Enter number:- "))
+
+# for i  in range (1,n+1):
+#     if n % i == 0 :
+#         print(i)
+
+# n = int(input("Enter number:- "))
+
+# for i  in range (1,n+1):
+#     if n%1 == 0 :
+#         print(i)
+
+
+#10\12\26
+
+#print the sum of all factors of a number 50-1+2+5+10+25 = 43
+
+# n = int(input("Enter number:- "))
+
+# sum = 0
+
+# for  i in range (1,n//2+1):
+#     if n %i == 0 :
+#         sum = sum +i
+
+# print(sum)
+
+# #Accept a  number and check
+
+# n = int(input("tell your number:- "))
+
+# sum = 0 
+# for i in range (1,n//2+1):
+#     sum =  sum  + i
+
+# if sum == n:
+#     print("perfect number") 
+# else:
+#     print("not a perfect number")
+
+
+#break, continue, else
+
+#break 
+
+# for i in range (1,6):
+#     if i ==3 :
+#      break
+#     print("how are you")
+
+#     print("What is your name")
+
+#     print("what is your age ")
+
+#continue 
+
+# for i in range (1,6):
+#    print("how are you")
+
+#    print("what is your name")
+#    if i  == 3:
+#        continue 
+#    print("what is your name")
+
+#    print("what is your age")
+
+   #else 
+
+
+   #prime number question 
+   #approach 1)*
+
+# n = int(input(Tell your number:- "))
+# count = 0 
+# if n  in range (1,n+1):
+#     count = count + 1 
+
+# if count == 2:
+#     print("prime number")
+# else:
+#     print(("composite number"))
+
+
+
+# n = int(input("Enter number:- "))
+
+# sum = 0
+
+# for  i in range (1,n//2+1):
+#     if n %i == 0 :
+#         sum = sum +i
+
+# print(sum)
+
+
+
+# n =  int(input("tell your number:- "))
+# sum  =  0  
+
+# for i in range (1,n+1):
+#     if n% i  == 0: 
+#         sum = sum +1
+
+# print(sum)
+
+# n=int(input("tell  your number:- "))
+# sum  = 0 
+
+# for i in range (1,n+1):
+#     if n% i == 0:
+#         sum =sum +1
+
+# print(sum)
+
+
+# n =  int(input("tell  your number:- "))
+# sum =  0  
+# for i in range (1,n+1):
+#     if n % i == 0 :
+#         sum =  sum +1
+
+# print(sum)
+
+# n =  int(input("tell  your number:- "))
+# sum =  0   
+# for i in range (1,n+1):
+#     if n%i ==0:
+#         sum =  sum +1
+
+# print(sum)
+
+# n =  int(input("tell  your numvber:- "))
+# sum = 0 
+# for i  in range (1,n+1):
+#     if n%i  == 0:
+#         sum =  sum +1
+
+#         print(sum)
+
+
+
+# n = int(input("tell  your number:- "))
+
+# sum =  0  
+# for i  in range (1,n+1):
+#     if n%i == 0 :
+#         sum = sum +1
+
+# print(sum)
+
+#11/12/26
+
+#approach 2 
+
+# n =  int(input("tell  your number:-"))
+
+# for i in range(2,n//2+1):
+#     if n%i == 0 :
+#         print("your number is composite")
+#         break 
+# else:
+#     print("your number is prime")
+
+
+
+# n =  int(input("tell your numbe:-"))
+
+# for i in range(2,n//2+1):
+#     if n%i  == 0:
+#         print("your number is composite:- ")
+#         break  
+# else:
+#     print("your number is prime:- ")
+
+
+#HCF OF TWO NUMBER 
+
+# a = int(input("please tell  your first nummber:-"))
+# b = int(input("please tell  your second number:- "))
+# if a > b :
+#   for i  in range(b,0,-1):
+#       if a%i==0 and b%i == 0 :
+#           print(f"HCF is {i}")
+#           break
+
+# else:
+#     for i in range (a,0,-1):
+#         if a%i == 0 and b%i == 0:
+#          print(f"HCF is {i}")
+#         break 
+
+#LCM  of 2 number
+
+
+
+# a = int(input("please tell  your first nummber:-"))
+# b = int(input("please tell  your second number:- "))
+
+# if a > b:
+#     for i in range(1,a+1):
+#         if (a*i)% b == 0:
+#             print(f"LCM is {a*i}")
+#             break
+
+# else:
+#      for i in range(1,b+1):
+#             if (b*i)% b == 0:
+#                 print(f"LCM is {b*i}")
+#                 break
+
+
+#12/12/26
+
+#question 1) HCF (Highest common factor)
+
+# a = int(input("Enter your first number:- "))
+# b = int(input("Enter your second number:- "))
+
+# hcf = 1 #assume 
+
+# for i  in range (1,a+1):
+#     if a%i == 0 and b%i == 0:
+#         hcf = 1 
+
+# print(hcf)
+
+
+# a = int(input("please tell  your first number:- "))
+# b = int(input("please enter your second number:- "))
+
+# HCF = 1 
+
+# for i in range (1,a+1):
+#     if a%i == 0  and  b%i == 0:
+#         HCF  = 1 
+
+# print(HCF)
+
+
+# a =  int(input("please enter your first number"))
+# b =  int(input("please enter your second number"))
+
+
+
+# if a > b:
+#     for i in range(1,a+1):
+#         if (a*i)% b == 0:
+#             print(f"LCM is {a*i}")
+#             break
+
+# else:
+#      for i in range(1,b+1):
+#             if (b*i)% a== 0:
+#                 print(f"LCM is {b*i}")
+#                 break
+
+
+
+
+# a = int(input("please tell your first number:- "))
+# b = int(input("plese tell your second number:- "))
+
+# if a > b:
+#      for i in range(1+a+1):
+#          if (a*1)% a == 0:
+#                print(f"LCM is {a*1}")
+#                break 
+
+# else:
+#      for i in range(b,+1):
+#           if (b*1)% b == 0 :
+#                print(f"LCM is {b*1}")
+#                break 
+
+#question 1028 -> 1 + 0 + 2 + 8 -> 11 
+# n = 1028 
+# sum = 0 
+
+# a =  1028 
+
+# for i in str(n):
+#     sum == sum + int(i)
+
+#     print(sum)
+
+
+# #Armstrong
+
+# n = 153
+
+# power = len(str(num))
+
+# sum =  0  
+
+# for i  in str(num):
+#     sum += int(i) ** power
+
+# if num == sum :
+#     print(f"{num} is an armstrong number.")
+# else:
+#       print(f"{num} is not an armstrong number.")
+
+# num = 1222
+# rev = palli
+
+#14/12/26  
+
+# a = 0  
+
+# while a<= 100:
+#     print(a)
+#     a = a + 1
+
+#sepreating your digits 
+
+
+
+# n = int(input("please enter your number:- "))
+
+# print(n%10)
+# n = n // 10 
+# print(n%10)
+# n = n // 10 
+# print(n%10)
+# n = n // 10 
+
+
+# n = int(input("please enter your number:- "))
+
+# while n > 0:
+#     print(n%10)
+#     n = n //10
+
+# question sum of all the digits
+# n =  int(input("please enter your number"))
+# sum = 0 
+# while n > 0:
+#      sum = sum + n % 10
+#      n =  n  // 10
+
+# print(sum) 
+
+# print the nummber inreverse order
+# n = int(input("pleasee enter yourr number"))
+
+# rev = 0 
+# while n > 0:
+#     rev = rev * 10 + n%10
+#     n = n // 10
+
+# print(rev)
+
+#print the number in reverse order and check weather its palindrome 
+# n = int(input("tell your number"))
+# copy = n 
+# rev = 0 
+# while n > 0:
+#     rev = rev * 10 + n%10
+#     n = n // 10 
+
+# if copy == rev :
+#     print("palindrome number")
+# else:
+#     print("not a palindrome")
+
+# strong number 15/12/26
+
+# n = int(input('enter your number:- '))
+
+# while n > 0:
+#     z = (n%10)
+#     fact = 1 
+#     for i in range (1,z+1):
+#         fact = fact * i
+#     print(fact)
+
+#     n = n //10
+
+# n = int(input("Enter  your number:- "))
+
+# sum = 0 
+# while n > 0:
+#     z = n%10 
+#     fact =  1 
+#     for i in range (1+z+1):
+#         fact = fact * i 
+#         sum = sum + fact
+
+#         n = n //10 
+# if copy == sum:
+#     print("your number is strong")
+# else:
+#     print("not a strong number ")
+
+# find all the digit that are prime in a number 
+
+# n = 123456
+
+# while n > 0:
+#     z = n%10 
+#     if z == 3 or z == 2 or z == 5 or z == 7:
+ 
+
+
+
+
+
+#        print(z)
+#         n = n//10
+
+# find all the numbers in a range from 1 -a.
+# a = int(input("tell your range"))
+# for j in range(2,a+1): 
+#  n = j 
+#  for i in range (2,n//2+1):
+#     if n%i == 0:
+#      break
+# else:
+#     print(j)
+
+# print all the strong number in a range 
+
+
+# while n > 0:
+#     z = (n%10)
+#     fact = 1 
+#     for i in range (1,z+1):
+#         fact = fact * i
+#     print(fact)
+
+#     n = n //10
+
+
+# while n > 0 :
+#    z  = (n%10)
+#    fact = 1 
+#    for i  in range (1,z+1):
+#       fact = fact * i 
+# print(fact)
+
+# n = n // 10 
+
+# 16/12/26
+
+# print all the strong number in a range (1-n)
+# a = int(input("tell your range")
+# for j in range (1,a+1):
+#    n = j
+#    copy = n 
+#    sum = 0 
+#    while n>0:
+#       z = (n%10)
+#       fact = 1 
+#       for i in range(1,z+1):
+#          fact *= i
+#          sum += fact 
+#          n = n//10
+
+#    if copy == sum:
+#       print(copy)
+

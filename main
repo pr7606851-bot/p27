@@ -1,0 +1,87 @@
+#7/12/26
+# unit = int(input("Enter the unit that you have consumed"))
+
+# if unit <-100:
+#     bill = unit *5
+
+# elif unit <=200:
+#     bill = unit *7 
+# else:
+#     bill = unit *10
+# print(f'My bill is {bill}')
+
+# #check discount 
+
+# if bill > 2000:
+#     discount = bill * 10/100
+# else:
+#     discount = 0
+# final_bill = bill - discount
+
+# print("total bill:",bill)
+# print('discount:,discount')
+# print('final bill:',final_bill)
+
+#8\12\26
+
+# marks = float(input("Enter graduation score"))
+# experience =int(input("Enter experience"))
+# score = int(input("Enter technical score out of 100"))
+
+# if marks >=60:
+#    if experience >=2:
+   
+#     if score >=60:
+#        print("selected reason 2years+ and tech score above 60")
+#    else:
+#        print("Rejected did  not the condition ")
+# else:
+
+#     if score >=80:
+
+#      print("selected reason is good tech.. score 80 abov..")
+#     else:
+#      print("Rejected low score")
+   
+# else:
+# print("Rejected: reason is low graduation marks")     
+
+
+#question 
+
+# )num = int(input("Enter your number")
+
+#question 6
+
+# text = "ABHISHEK"
+# for ch in text:
+#      print(ch)
+
+
+# for i in range (len(text)):
+#     print(text[1]) #->index
+# 0.1
+
+
+# text = "ABHISHEK"
+
+# count = 0 
+# for i  in text:
+#  if i in "aeiouAEIOU":
+#     count +=1
+# print(count)            
+
+#14/12/26
+
+# text = input('Enter your string')
+# for ch in text:
+#     if 'A' <= ch  <='Z':
+#         pass  
+#     elif 'a' <= ch <='z':
+#         pass
+#     elif '0' <= ch <='9':
+#         pass
+#     else:
+#         special_count +=1
+# print(f' Total number of Special ch.. is {special_count}')
+
